@@ -60,7 +60,7 @@
       </aside>
 
       <article class="prose reveal">
-        <span class="updated"><span class="dot"></span>Última actualització: 18 de novembre de 2026</span>
+        <span class="updated"><span class="dot"></span>Última actualització: 1 de desembre de 2026</span>
 
         <h2 id="resum">Resum ràpid</h2>
         <p><b>AprènCatalà és gratuïta i es pot fer servir sense compte.</b> Si no inicies sessió, el teu progrés es guarda <b>només al teu dispositiu</b> i no surt d'allà. <b>Opcionalment</b> pots crear un compte (amb Google o amb correu electrònic) per sincronitzar el progrés entre dispositius, activar <b>recordatoris</b> per practicar i participar a la <b>Lliga AprènCatalà</b>. Aquestes funcions són voluntàries i, quan les uses, algunes dades es desen als serveis de <b>Google Firebase</b>. Fins al 17 de novembre de 2026, amb el compte també pots provar uns <b>exercicis d'expressió escrita</b> que es corregeixen amb ajuda d'IA: el text s'envia a <b>Anthropic</b>, que el corregeix, i nosaltres no el desem. No fem servir les teves dades per a publicitat ni les venem a ningú.</p>
@@ -103,7 +103,10 @@
         <p>Els servidors que allotgen el lloc i els serveis (inclosos els de Google Firebase) poden registrar de manera temporal informació tècnica habitual (adreça IP, tipus de navegador, hora d'accés) per garantir la seguretat i el bon funcionament del servei.</p>
 
         <h3>2.9 Estadístiques de visites del lloc web</h3>
-        <p>En <b>aquest lloc web</b> (aprencatala.cat) fem servir <b>Cloudflare Web Analytics</b> per saber quanta gent el visita. És una eina d'analítica <b>sense galetes</b>: no desa res al teu dispositiu, no et posa cap identificador i no et segueix entre webs diferents. Només en resulten dades <b>agregades i anònimes</b>: pàgines visitades, país, tipus de dispositiu i des d'on s'hi ha arribat. L'adreça IP es processa de manera transitòria per deduir-ne el país i no s'emmagatzema. No podem saber qui ets ni relacionar aquestes visites amb el teu compte.</p>
+        <p>En <b>aquest lloc web</b> (aprencatala.cat) fem servir dues eines per saber quanta gent el visita i com el fa servir: <b>Cloudflare Web Analytics</b> i <b>Umami</b>. Totes dues funcionen <b>sense galetes</b> i no desen res al teu dispositiu. No podem saber qui ets ni relacionar aquestes visites amb el teu compte.</p>
+        <p><b>Cloudflare Web Analytics</b> no et posa cap identificador i no et segueix entre webs diferents. Només en resulten dades <b>agregades i anònimes</b>: pàgines visitades, país, tipus de dispositiu i des d'on s'hi ha arribat. L'adreça IP es processa de manera transitòria per deduir-ne el país i no s'emmagatzema.</p>
+        <p><b>Umami</b> registra les pàgines visitades, des d'on s'hi ha arribat, el navegador, el sistema operatiu, l'idioma, el tipus de dispositiu i la mida de la pantalla, la ubicació aproximada (país, regió i ciutat) i els <b>clics</b> als botons de la portada que porten a l'app i a Google Play. Per saber si unes quantes visites són del mateix navegador, calcula un <b>codi</b> (<i>hash</i>) a partir de l'adreça IP i de la informació que el navegador envia sobre ell mateix. El codi canvia cada mes, i els de mesos diferents no es relacionen automàticament entre ells. Fem servir el mateix espai d'Umami per a altres webs nostres: si en visites més d'una dins del mateix mes, el codi pot ser el mateix.</p>
+        <p>Umami processa l'adreça IP de manera transitòria, per calcular aquest codi i deduir la ubicació aproximada, i no la desa amb les estadístiques. Umami i els seus proveïdors d'infraestructura la poden anotar, a part, en registres tècnics i de seguretat. Les estadístiques es desen a la <b>regió europea</b> d'Umami i es conserven <b>6 mesos</b>, a banda de les còpies de seguretat.</p>
         <p>Aquesta mesura és <b>només del lloc web</b>: l'aplicació (app.aprencatala.cat i l'app d'Android) <b>no</b> porta cap eina d'analítica.</p>
 
         <h2 id="finalitats">3. Per a què tractem les teves dades</h2>
@@ -122,7 +125,7 @@
         <h2 id="base">4. Base legal</h2>
         <ul>
           <li><b>Consentiment exprés</b> (art. 6.1.a RGPD): creació de compte, sincronització del progrés, enviament de recordatoris, participació a la Lliga AprènCatalà, correcció dels textos dels exercicis d'expressió escrita amb la seva enquesta i enviament del formulari de contacte. Pots retirar el consentiment en qualsevol moment (tancant la sessió, desactivant els recordatoris, sortint de la lliga, deixant d'enviar textos o demanant la supressió).</li>
-          <li><b>Interès legítim</b> (art. 6.1.f RGPD): tractament de dades tècniques per mantenir el servei segur i operatiu, i obtenció d'<b>estadístiques agregades de visites</b> del lloc web per entendre'n l'ús i millorar-lo. Com que aquesta mesura no fa servir galetes ni cap emmagatzematge al teu dispositiu, no requereix consentiment previ. També hi entra el recompte agregat dels idiomes de les explicacions que es trien a l'app.</li>
+          <li><b>Interès legítim</b> (art. 6.1.f RGPD): tractament de dades tècniques per mantenir el servei segur i operatiu, i obtenció d'<b>estadístiques de visites</b> del lloc web i de clics als botons que porten a l'app i a Google Play (apartat 2.9), per entendre'n l'ús i millorar-lo. Com que aquesta mesura no fa servir galetes ni desa res al teu dispositiu, no requereix consentiment previ. També hi entra el recompte agregat dels idiomes de les explicacions que es trien a l'app.</li>
         </ul>
 
         <h2 id="conservacio">5. Quant de temps conservem les dades</h2>
@@ -143,12 +146,13 @@
           <li><b>Cloudflare</b> (cloudflare.com): allotja el servei que fa de pont entre l'app i Anthropic, i els comptadors de correccions dels exercicis d'expressió escrita.</li>
           <li><b>FormSubmit</b> (formsubmit.co): gestiona l'enviament dels missatges del formulari de contacte sense exposar l'adreça pública.</li>
           <li><b>Cloudflare Web Analytics</b> (cloudflare.com): proporciona les estadístiques agregades de visites del lloc web, sense galetes. Consulta la <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">política de privacitat de Cloudflare</a>.</li>
+          <li><b>Umami</b> (umami.is): proporciona les estadístiques de visites i de clics del lloc web, sense galetes. És un servei d'Umami Software, Inc. (Estats Units), que actua com a encarregat del tractament. Consulta la <a href="https://umami.is/privacy" target="_blank" rel="noopener">política de privacitat d'Umami</a> i el seu <a href="https://umami.is/dpa" target="_blank" rel="noopener">acord de tractament de dades</a>.</li>
           <li><b>Ko-fi</b> (ko-fi.com): enllaç opcional per a donacions voluntàries. Si hi accedeixes, se t'aplica la seva política.</li>
         </ul>
         <p>No cedim les teves dades a tercers per a finalitats pròpies d'aquests, llevat d'obligació legal.</p>
 
         <h2 id="transferencies">7. Transferències internacionals</h2>
-        <p>Alguns d'aquests proveïdors (Google Firebase, Google Fonts, FormSubmit, Cloudflare, Anthropic) poden tractar dades en servidors situats <b>fora de l'Espai Econòmic Europeu</b>. En aquests casos, la transferència es fa a l'empara de les <b>clàusules contractuals tipus</b> de la Comissió Europea o d'altres garanties adequades que preveu el RGPD.</p>
+        <p>Alguns d'aquests proveïdors (Google Firebase, Google Fonts, FormSubmit, Cloudflare, Umami, Anthropic) poden tractar dades en servidors situats <b>fora de l'Espai Econòmic Europeu</b>. En aquests casos, la transferència es fa a l'empara de les <b>clàusules contractuals tipus</b> de la Comissió Europea o d'altres garanties adequades que preveu el RGPD. En el cas d'Umami, les estadístiques es desen a la seva regió europea, però la xarxa de distribució, la seguretat, el suport i els registres tècnics poden fer servir serveis de fora; el seu acord de tractament de dades incorpora les clàusules contractuals tipus.</p>
 
         <h2 id="cookies">8. Galetes i emmagatzematge local</h2>
         <p>El lloc no fa servir galetes de seguiment ni de publicitat, i tampoc no en fa servir l'eina d'estadístiques de visites descrita a l'apartat 2.9. L'aplicació utilitza l'<b>emmagatzematge local</b> del navegador (localStorage / IndexedDB) per guardar el teu progrés i les preferències i, si inicies sessió, per mantenir la sessió oberta de manera segura (Firebase Authentication). Aquesta informació no es comparteix amb finalitats publicitàries.</p>
@@ -203,6 +207,9 @@
 
 <!-- Cloudflare Web Analytics — mesura agregada de visites, sense galetes ni identificadors -->
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a4711f758ae741c3939c7b59d9fa77a0"}'></script>
+
+<!-- Umami — visites i clics als botons cap a l'app i Play, sense galetes (privacitat.html, 2.9) -->
+<script defer src="https://cloud.umami.is/script.js" data-website-id="4e0f4e64-f43a-4cee-8d9a-999d1b98e036" data-domains="aprencatala.cat"></script>
 
 </body>
 </html>
