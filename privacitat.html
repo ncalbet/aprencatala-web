@@ -60,7 +60,7 @@
       </aside>
 
       <article class="prose reveal">
-        <span class="updated"><span class="dot"></span>Última actualització: 24 de desembre de 2026</span>
+        <span class="updated"><span class="dot"></span>Última actualització: 26 de desembre de 2026</span>
 
         <h2 id="resum">Resum ràpid</h2>
         <p><b>AprènCatalà és gratuïta i es pot fer servir sense compte.</b> Si no inicies sessió, el teu progrés es guarda <b>només al teu dispositiu</b> i no surt d'allà. <b>Opcionalment</b> pots crear un compte (amb Google o amb correu electrònic) per sincronitzar el progrés entre dispositius, activar <b>recordatoris</b> per practicar, participar a la <b>Lliga AprènCatalà</b> i sortir als rànquings de <b>Lligamots</b>, el joc diari. Aquestes funcions són voluntàries i, quan les uses, algunes dades es desen als serveis de <b>Google Firebase</b>. Fins al 17 de novembre de 2026, amb el compte també pots provar uns <b>exercicis d'expressió escrita</b> que es corregeixen amb ajuda d'IA: el text s'envia a <b>Anthropic</b>, que el corregeix, i nosaltres no el desem. No fem servir les teves dades per a publicitat ni les venem a ningú.</p>
@@ -84,7 +84,7 @@
         <p>Iniciar sessió és sempre voluntari: pots continuar fent servir l'app sense compte.</p>
 
         <h3>2.3 Sincronització del progrés (opcional, amb compte)</h3>
-        <p>Si tens la sessió iniciada, el teu <b>progrés d'aprenentatge</b> (exercicis fets, XP, ratxa, dominis) es desa a <b>Cloud Firestore</b> (Google), associat al teu identificador d'usuari, perquè el puguis recuperar i sincronitzar entre dispositius. Si tries un <b>pseudònim</b> al Perfil amb la sessió iniciada, també es desa amb el teu compte i queda reservat per a tu: ningú més no el pot fer servir. L'<b>idioma de les explicacions</b> que triïs (català, castellà o anglès) també es desa amb el teu compte, només per saber quanta gent tria cada idioma.</p>
+        <p>Si tens la sessió iniciada, el teu <b>progrés d'aprenentatge</b> (exercicis fets, XP, ratxa, dominis) es desa a <b>Cloud Firestore</b> (Google), associat al teu identificador d'usuari, perquè el puguis recuperar i sincronitzar entre dispositius. Si tries un <b>pseudònim</b> al Perfil amb la sessió iniciada, també es desa amb el teu compte i queda reservat per a tu: ningú més no el pot fer servir. L'<b>idioma de les explicacions</b> que triïs (català, castellà o anglès) també es desa amb el teu compte, només per saber quanta gent tria cada idioma. La resposta a <b>per a què vols el català</b>, si la dones en començar, es desa amb el teu progrés: serveix per triar quins nivells i exercicis t'ensenyem primer i per saber quanta gent té cada objectiu.</p>
 
         <h3>2.4 Recordatoris i notificacions (opcional, requereix activació)</h3>
         <p>Si <b>actives els recordatoris</b>, demanem el teu permís al navegador i, si l'atorgues, desem a Cloud Firestore un <b>identificador tècnic del dispositiu</b> (token de notificacions push) i les teves <b>preferències</b> (hora i freqüència). Aquestes dades serveixen únicament per enviar-te recordatoris de pràctica a través de <b>Firebase Cloud Messaging</b> (Google). Pots <b>desactivar-los</b> en qualsevol moment des de Perfil → Recordatoris; en fer-ho, deixem d'enviar-te'n.</p>
@@ -124,7 +124,8 @@
           <li>Desar les teves partides de <b>Lligamots</b>, ensenyar-te'n les estadístiques i mostrar-ne els <b>rànquings</b>, si hi entres.</li>
           <li>Detectar <b>trampes</b> als rànquings i saber com es juga a Lligamots i quanta gent hi arriba, per millorar-lo.</li>
           <li><b>Corregir els textos</b> que escrius als exercicis d'expressió escrita i, amb l'enquesta, saber com millorar-los.</li>
-          <li>Saber quanta gent tria cada <b>idioma de les explicacions</b>, en un recompte agregat.</li>
+          <li>Proposar-te els nivells i els exercicis que tenen més a veure amb el que vols fer amb el català, si ens ho has dit.</li>
+          <li>Saber quanta gent tria cada <b>idioma de les explicacions</b> i cada <b>objectiu</b>, en un recompte agregat.</li>
           <li>Saber quanta gent visita el <b>lloc web</b> i quants clics porten a l'app i a Google Play, per millorar-lo.</li>
           <li>Respondre les consultes que ens fas pel formulari de contacte.</li>
           <li>Garantir la seguretat i el bon funcionament del servei.</li>
@@ -135,7 +136,7 @@
         <h2 id="base">4. Base legal</h2>
         <ul>
           <li><b>Consentiment exprés</b> (art. 6.1.a RGPD): creació de compte, sincronització del progrés, enviament de recordatoris, participació a la Lliga AprènCatalà, partides de Lligamots amb compte i participació als seus rànquings, correcció dels textos dels exercicis d'expressió escrita amb la seva enquesta i enviament del formulari de contacte. Pots retirar el consentiment en qualsevol moment (tancant la sessió, desactivant els recordatoris, sortint de la lliga o del rànquing, deixant d'enviar textos o demanant la supressió).</li>
-          <li><b>Interès legítim</b> (art. 6.1.f RGPD): tractament de dades tècniques per mantenir el servei segur i operatiu, i obtenció d'<b>estadístiques de visites</b> del lloc web i de clics als botons que porten a l'app i a Google Play (apartat 2.9), per entendre'n l'ús i millorar-lo. Com que aquesta mesura no fa servir galetes ni desa res al teu dispositiu, no requereix consentiment previ. També hi entra el recompte agregat dels idiomes de les explicacions que es trien a l'app, la detecció de trampes als rànquings de Lligamots i l'anàlisi de com s'hi juga i de quanta gent hi arriba (apartat 2.10).</li>
+          <li><b>Interès legítim</b> (art. 6.1.f RGPD): tractament de dades tècniques per mantenir el servei segur i operatiu, i obtenció d'<b>estadístiques de visites</b> del lloc web i de clics als botons que porten a l'app i a Google Play (apartat 2.9), per entendre'n l'ús i millorar-lo. Com que aquesta mesura no fa servir galetes ni desa res al teu dispositiu, no requereix consentiment previ. També hi entra el recompte agregat dels idiomes de les explicacions i dels objectius que es trien a l'app, la detecció de trampes als rànquings de Lligamots i l'anàlisi de com s'hi juga i de quanta gent hi arriba (apartat 2.10).</li>
         </ul>
 
         <h2 id="conservacio">5. Quant de temps conservem les dades</h2>
