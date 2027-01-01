@@ -60,7 +60,7 @@
       </aside>
 
       <article class="prose reveal">
-        <span class="updated"><span class="dot"></span>Última actualització: 31 de desembre de 2026</span>
+        <span class="updated"><span class="dot"></span>Última actualització: 1 de gener de 2027</span>
 
         <h2 id="resum">Resum ràpid</h2>
         <p><b>AprènCatalà és gratuïta i es pot fer servir sense compte.</b> Si no inicies sessió, el teu progrés es guarda <b>només al teu dispositiu</b> i no surt d'allà. <b>Opcionalment</b> pots crear un compte (amb Google o amb correu electrònic) per sincronitzar el progrés entre dispositius, activar <b>recordatoris</b> per practicar, participar a la <b>Lliga AprènCatalà</b> i sortir als rànquings de <b>Lligamots</b>, el joc diari. Aquestes funcions són voluntàries i, quan les uses, algunes dades es desen als serveis de <b>Google Firebase</b>. No fem servir les teves dades per a publicitat ni les venem a ningú.</p>
@@ -102,18 +102,19 @@
         <h3>2.8 Dades tècniques</h3>
         <p>Els servidors que allotgen el lloc i els serveis (inclosos els de GitHub i Google Firebase) poden registrar de manera temporal informació tècnica habitual (adreça IP, tipus de navegador, hora d'accés) per garantir la seguretat i el bon funcionament del servei.</p>
 
-        <h3>2.9 Estadístiques de visites del lloc web</h3>
+        <h3>2.9 Estadístiques de visites del lloc web i de lligamots.cat</h3>
         <p>En <b>aquest lloc web</b> (aprencatala.cat) fem servir dues eines per saber quanta gent el visita i com el fa servir: <b>Cloudflare Web Analytics</b> i <b>Umami</b>. Totes dues funcionen <b>sense galetes</b> i no desen res al teu dispositiu. No podem saber qui ets ni relacionar aquestes visites amb el teu compte.</p>
         <p><b>Cloudflare Web Analytics</b> no et posa cap identificador i no et segueix entre webs diferents. Només en resulten dades <b>agregades i anònimes</b>: pàgines visitades, país, tipus de dispositiu i des d'on s'hi ha arribat. L'adreça IP es processa de manera transitòria per deduir-ne el país i no s'emmagatzema.</p>
         <p><b>Umami</b> registra les pàgines visitades, des d'on s'hi ha arribat, el navegador, el sistema operatiu, l'idioma, el tipus de dispositiu i la mida de la pantalla, la ubicació aproximada (país, regió i ciutat) i els <b>clics</b> als botons de la portada que porten a l'app i a Google Play. Per saber si unes quantes visites són del mateix navegador, calcula un <b>codi</b> (<i>hash</i>) a partir de l'adreça IP i de la informació que el navegador envia sobre ell mateix. El codi canvia cada mes, i els de mesos diferents no es relacionen automàticament entre ells. Fem servir el mateix espai d'Umami per a altres webs nostres: si en visites més d'una dins del mateix mes, el codi pot ser el mateix.</p>
         <p>Umami processa l'adreça IP de manera transitòria, per calcular aquest codi i deduir la ubicació aproximada, i no la desa amb les estadístiques. Umami i els seus proveïdors d'infraestructura la poden anotar, a part, en registres tècnics i de seguretat. Les estadístiques es desen a la <b>regió europea</b> d'Umami i es conserven <b>6 mesos</b>, a banda de les còpies de seguretat.</p>
-        <p>Aquesta mesura és <b>només d'aprencatala.cat</b>: l'aplicació (app.aprencatala.cat i l'app d'Android) i lligamots.cat <b>no</b> porten cap eina d'analítica.</p>
+        <p>A <b>lligamots.cat</b> només fem servir <b>Umami</b>, tant si tens compte com si no. A més de les visites, compta quan es comença una partida, es troba un grup, s'acaba o es comparteix el joc. De cada partida hi anotem el tauler, els errors, els grups trobats, si s'ha resolt i <b>si hi ha la sessió iniciada o no</b>. Umami hi afegeix l'hora. No hi enviem el teu correu, ni cap identificador del teu compte, ni les paraules que tries.</p>
+        <p>L'aplicació (app.aprencatala.cat i l'app d'Android), també quan hi jugues a Lligamots, <b>no</b> porta cap eina d'analítica.</p>
 
         <h3>2.10 Lligamots, el joc diari (opcional)</h3>
         <p>Lligamots és el joc de paraules d'AprènCatalà. S'hi juga dins de l'app i a <b>lligamots.cat</b>, amb el mateix compte i els mateixos rànquings.</p>
         <p><b>Sense compte</b>, les partides es guarden només al teu dispositiu. Si després inicies la sessió en el mateix navegador, passen al teu compte.</p>
         <p><b>Amb compte</b>, de cada repte acabat desem a Cloud Firestore els <b>errors</b>, el <b>temps</b> i el <b>registre d'intents</b> (quines paraules has triat a cada intent i en quin moment de la partida). Ho fem servir per ensenyar-te les teves estadístiques, recuperar la partida en un altre dispositiu, detectar trampes al rànquing i saber com es juga, per millorar el joc. Les altres persones que hi juguen no veuen aquest registre.</p>
-        <p><b>Al rànquing només hi surts si toques «Entra al rànquing».</b> S'hi mostren el teu <b>pseudònim</b> (el mateix de tot AprènCatalà), els <b>errors</b> i el <b>temps</b> de cada repte, i els <b>punts</b> i els <b>dies jugats</b> de la setmana. El veuen les persones que tenen la sessió iniciada. No s'hi mostra el teu correu ni cap identificador del teu compte, només l'identificador aleatori que també fa servir la Lliga. Pots <b>sortir-ne</b> quan vulguis des del mateix rànquing: llavors s'esborren els resultats que hi tenies, de totes les setmanes, i conserves les estadístiques. Si canvies de pseudònim, a les setmanes passades hi queda el d'abans.</p>
+        <p><b>Al rànquing només hi surts si toques «Entra al rànquing».</b> S'hi mostren el teu <b>pseudònim</b> (el mateix de tot AprènCatalà), els <b>errors</b>, els <b>grups trobats</b> i el <b>temps</b> de cada repte, i els <b>punts</b> i els <b>dies jugats</b> de la setmana. El veuen les persones que tenen la sessió iniciada. No s'hi mostra el teu correu ni cap identificador del teu compte, només l'identificador aleatori que també fa servir la Lliga. Pots <b>sortir-ne</b> quan vulguis des del mateix rànquing: llavors s'esborren els resultats que hi tenies, de totes les setmanes, i conserves les estadístiques. Si canvies de pseudònim, a les setmanes passades hi queda el d'abans.</p>
         <p>Si et fas el compte a lligamots.cat, o després d'arribar a l'app per l'enllaç del joc, hi apuntem que <b>has arribat pel joc</b>, per saber quanta gent nova en ve.</p>
 
         <h2 id="finalitats">3. Per a què tractem les teves dades</h2>
@@ -136,7 +137,7 @@
         <h2 id="base">4. Base legal</h2>
         <ul>
           <li><b>Consentiment exprés</b> (art. 6.1.a RGPD): creació de compte, sincronització del progrés, enviament de recordatoris, participació a la Lliga AprènCatalà, partides de Lligamots amb compte i participació als seus rànquings, participació a la prova d'expressió escrita i a la seva enquesta i enviament del formulari de contacte. Pots retirar el consentiment en qualsevol moment (tancant la sessió, desactivant els recordatoris, sortint de la lliga o del rànquing o demanant la supressió).</li>
-          <li><b>Interès legítim</b> (art. 6.1.f RGPD): tractament de dades tècniques per mantenir el servei segur i operatiu, i obtenció d'<b>estadístiques de visites</b> del lloc web i de clics als botons que porten a l'app i a Google Play (apartat 2.9), per entendre'n l'ús i millorar-lo. Com que aquesta mesura no fa servir galetes ni desa res al teu dispositiu, no requereix consentiment previ. També hi entra el recompte agregat dels idiomes de les explicacions i dels objectius que es trien a l'app, el dels resultats dels tests de nivell i de final de nivell, la detecció de trampes als rànquings de Lligamots i l'anàlisi de com s'hi juga i de quanta gent hi arriba (apartat 2.10).</li>
+          <li><b>Interès legítim</b> (art. 6.1.f RGPD): tractament de dades tècniques per mantenir el servei segur i operatiu, i obtenció d'<b>estadístiques de visites</b> del lloc web i de lligamots.cat, de clics als botons que porten a l'app i a Google Play i de com van les partides a lligamots.cat (apartat 2.9), per entendre'n l'ús i millorar-lo. Com que aquesta mesura no fa servir galetes ni desa res al teu dispositiu, no requereix consentiment previ. També hi entra el recompte agregat dels idiomes de les explicacions i dels objectius que es trien a l'app, el dels resultats dels tests de nivell i de final de nivell, la detecció de trampes als rànquings de Lligamots i l'anàlisi de com s'hi juga i de quanta gent hi arriba (apartat 2.10).</li>
         </ul>
 
         <h2 id="conservacio">5. Quant de temps conservem les dades</h2>
@@ -147,7 +148,7 @@
           <li><b>Lligamots:</b> les partides i el registre d'intents es conserven mentre el compte estigui actiu; els resultats del rànquing, fins que en surtis. Si esborres el compte, s'elimina tot.</li>
           <li><b>Prova d'expressió escrita:</b> el total de correccions i les respostes de l'enquesta es conserven mentre el compte estigui actiu; si l'esborres, les respostes s'eliminen i el total que en queda ja no es pot relacionar amb ningú.</li>
           <li><b>Missatges del formulari de contacte:</b> fins a un màxim de 12 mesos.</li>
-          <li><b>Estadístiques de visites del lloc web</b> (apartat 2.9): les d'Umami, 6 mesos, a banda de les còpies de seguretat. Les de Cloudflare Web Analytics, senceres durant 7 dies; després Cloudflare les redueix a una mostra d'un 10%, i les podem consultar durant 6 mesos.</li>
+          <li><b>Estadístiques de visites del lloc web i de lligamots.cat</b> (apartat 2.9): les d'Umami, 6 mesos, a banda de les còpies de seguretat. Les de Cloudflare Web Analytics, senceres durant 7 dies; després Cloudflare les redueix a una mostra d'un 10%, i les podem consultar durant 6 mesos.</li>
           <li><b>Dades tècniques</b> (apartat 2.8): un màxim de 30 dies. Les que desa GitHub, el temps que marca la seva pròpia política.</li>
         </ul>
 
@@ -159,7 +160,7 @@
           <li><b>Cloudflare</b> (cloudflare.com): guarda el total de correccions de la prova d'expressió escrita.</li>
           <li><b>FormSubmit</b> (formsubmit.co): gestiona l'enviament dels missatges del formulari de contacte sense exposar l'adreça pública.</li>
           <li><b>Cloudflare Web Analytics</b> (cloudflare.com): proporciona les estadístiques agregades de visites del lloc web, sense galetes. Consulta la <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">política de privacitat de Cloudflare</a>.</li>
-          <li><b>Umami</b> (umami.is): proporciona les estadístiques de visites i de clics del lloc web, sense galetes. És un servei d'Umami Software, Inc. (Estats Units), que actua com a encarregat del tractament. Consulta la <a href="https://umami.is/privacy" target="_blank" rel="noopener">política de privacitat d'Umami</a> i el seu <a href="https://umami.is/dpa" target="_blank" rel="noopener">acord de tractament de dades</a>.</li>
+          <li><b>Umami</b> (umami.is): proporciona les estadístiques de visites i de clics del lloc web, i les de visites i partides de lligamots.cat, sense galetes. És un servei d'Umami Software, Inc. (Estats Units), que actua com a encarregat del tractament. Consulta la <a href="https://umami.is/privacy" target="_blank" rel="noopener">política de privacitat d'Umami</a> i el seu <a href="https://umami.is/dpa" target="_blank" rel="noopener">acord de tractament de dades</a>.</li>
           <li><b>Ko-fi</b> (ko-fi.com): enllaç opcional per a donacions voluntàries. Si hi accedeixes, se t'aplica la seva política.</li>
         </ul>
         <p>No cedim les teves dades a tercers per a finalitats pròpies d'aquests, llevat d'obligació legal.</p>
