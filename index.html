@@ -531,12 +531,13 @@
   .feature.gold .ico{background:linear-gradient(135deg, var(--gold), var(--gold-2)); color:var(--navy); box-shadow:0 8px 20px -8px rgba(245,158,11,.6)}
   .feature.green .ico{background:linear-gradient(135deg, var(--green), var(--green-deep)); color:#fff; box-shadow:0 8px 20px -8px rgba(22,163,74,.5)}
   .feature.cream .ico{background:#fff; color:var(--navy); border:1.5px solid var(--line); box-shadow:0 4px 12px -2px rgba(26,47,78,.1)}
-  /* La graella queda exactament plena amb 5 targetes (la gran ocupa dues files).
-     La sisena ha d'ocupar una fila sencera o deixaria dos buits al costat.
+  /* La graella queda exactament plena amb 8 targetes (la gran ocupa dues files).
+     La novena ha d'ocupar una fila sencera o deixaria dos buits al costat.
      Que sigui la del mòdul IEC encaixa: és el mòdul transversal, el que
      travessa tots els nivells. Funciona als tres punts de ruptura perquè
      «1 / -1» s'adapta a les columnes que hi hagi (3, 2 o 1). */
   .feature.wide{grid-column:1 / -1}
+  .feature p a{color:inherit; font-weight:600}
   .feature h3{
     font-family:"Libre Caslon Text", Georgia, serif;
     font-size:22px; margin:0; color:var(--navy); line-height:1.15;
@@ -596,6 +597,7 @@
   @media (max-width:980px){
     .features-grid{grid-template-columns:1fr 1fr}
     .feature.big{grid-row:span 1; grid-column:span 2}
+    .feature.omple{grid-column:1 / -1}   /* set targetes petites en dues columnes: l'última, sencera */
   }
   @media (max-width:580px){
     .features-grid{grid-template-columns:1fr}
@@ -1263,6 +1265,30 @@
         <p>Obre el navegador, escull un nivell i comença. El teu progrés es guarda al teu dispositiu.</p>
       </div>
 
+      <div class="feature green reveal">
+        <div class="ico">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg>
+        </div>
+        <h3>Test de nivell</h3>
+        <p>No saps per on començar? Respon 12 preguntes, en uns 4 minuts, i et diem quin nivell et convé.</p>
+      </div>
+
+      <div class="feature gold reveal">
+        <div class="ico">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+        </div>
+        <h3>Lligamots, el joc diari</h3>
+        <p>Cada dia, dos reptes: quines paraules van juntes? Juga-hi a l'app o a <a href="https://lligamots.cat/">lligamots.cat</a>, també sense compte.</p>
+      </div>
+
+      <div class="feature cream omple reveal">
+        <div class="ico">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg>
+        </div>
+        <h3>Lliga setmanal</h3>
+        <p>Cada dilluns, una classificació nova. Practica, suma punts i guanya medalles. Cal un compte gratuït.</p>
+      </div>
+
       <div class="feature wide reveal">
         <div class="ico">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
@@ -1524,7 +1550,7 @@
       <p>Obre el navegador o l'app i comença. No hi ha versió premium amagada, ni pop-ups, ni anuncis. Només català.</p>
       <ul class="free-list">
         <li><span class="ck">✓</span>Totes les funcionalitats incloses</li>
-        <li><span class="ck">✓</span>Comença en menys de 5 segons</li>
+        <li><span class="ck">✓</span>Amb un test ràpid per saber per on començar</li>
         <li><span class="ck">✓</span>Funciona al navegador i a Android</li>
         <li><span class="ck">✓</span>El teu progrés es guarda al teu dispositiu</li>
       </ul>
